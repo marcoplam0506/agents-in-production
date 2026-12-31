@@ -1,0 +1,17 @@
+# credentials and local config, never in this repo
+*.key
+*.pem
+.env
+.env.*
+*token*
+*secret*
+credentials*
+keys.json
+*.config.json
+
+# local scratch
+outputs/
+.venv/
+__pycache__/
+.DS_Store
+*.tmp
