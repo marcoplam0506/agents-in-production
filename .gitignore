@@ -16,5 +16,8 @@ __pycache__/
 .DS_Store
 *.tmp
 
-# 私人运行笔记，不公开
+# private operating notes, not public
 NOTES.local.md
+
+# anything *.local.md is a private note
+*.local.md

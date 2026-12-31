@@ -11,6 +11,22 @@ Most writing about agent reliability comes from people building agent frameworks
 other side of it. These agents spend money, write to customers, and have been wrong in ways that
 cost something.
 
+## First finding
+
+I classified all 54 standing corrections currently in the agents' rules file by one question: could a
+deterministic check have enforced this, instead of a sentence asking the model to remember it?
+
+**24 of 54, or 44%, could. Nine, or 17%, genuinely could not.** The enforceable ones are about form,
+membership, ordering and thresholds. The unenforceable ones are about rhetoric, priority and stance.
+
+The part I did not expect: four of the enforceable rules are pure ordering, do A before B, and those
+are the ones with known cost behind them. An ordering rule reads like a discipline problem, so it
+gets written down more firmly instead of asserted, even though asserting it is the cheapest check in
+the table.
+
+[Read the study](studies/01-corrections-that-should-be-code/README.md)
+[the 54 rules, generalized and classified](studies/01-corrections-that-should-be-code/data.md)
+
 ## Why checks instead of rules
 
 Adding a line to a rules file asks the model to remember. A check does not ask. It fails the run.
@@ -32,6 +48,7 @@ So the question this repo asks of every failure is not "what should the agent ha
 | `patterns/` | One file per failure pattern. The curated output of this repo. |
 | `checks/` | Runnable guards. Where a pattern has a code answer, it lives here. |
 | `log/` | Dated working notes. Cheap input, not all of it graduates. |
+| `studies/` | Counted findings across many failures, rather than one at a time. |
 
 ## Entry format
 
