@@ -24,8 +24,13 @@ are the ones with known cost behind them. An ordering rule reads like a discipli
 gets written down more firmly instead of asserted, even though asserting it is the cheapest check in
 the table.
 
+The second finding came out of verifying the first. One rule adjusts a numeric scoring weight, and
+the file it lives in currently states three incompatible versions of that weight at once, because
+each revision was appended rather than applied. Prose does not support deletion, so a rules file
+grows strata and the model resolves the conflict at read time, on every run.
+
 [Read the study](studies/01-corrections-that-should-be-code/README.md)
-[the 54 rules, generalized and classified](studies/01-corrections-that-should-be-code/data.md)
+[The 54 rules, generalized and classified](studies/01-corrections-that-should-be-code/data.md)
 
 ## Why checks instead of rules
 
